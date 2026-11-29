@@ -499,7 +499,17 @@
     "research_focus": {
       "en": "Coding agents, training data synthesis, self-improvement, RSI, and repository-level generation.",
       "zh": "编程智能体、训练数据合成、自我改进、RSI 与仓库级代码生成。"
-    }
+    },
+    "teaching_experience": [
+      {
+        "year": 2026,
+        "role": "Teaching Assistant",
+        "institution": "Shanghai Jiao Tong University",
+        "course_en": "Software Engineering Principles and Practice",
+        "course_zh": "软件工程原理与实践",
+        "source": "User-provided teaching experience on 2026-11-30"
+      }
+    ]
   },
-  "last_updated_on": "2026-11-17"
+  "last_updated_on": "2026-11-30"
 }
