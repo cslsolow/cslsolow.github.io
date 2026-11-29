@@ -82,7 +82,7 @@ python3 scripts/refresh-preview-assets.py
 
 ## 标签页图标
 
-`assets/favicon.svg` 使用黑底、金色 SC 字母和细金边。字母由 SVG 路径绘制，不依赖外部字体。修改图标后同样运行资源版本脚本，避免浏览器继续显示旧图标。
+`assets/favicon.svg` 使用黑底、金色 40 数字和细金边。数字由 SVG 路径绘制，不依赖外部字体。修改图标后同样运行资源版本脚本，避免浏览器继续显示旧图标。
 
 ## 论文类别图标
 
