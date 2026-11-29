@@ -3,6 +3,10 @@
   const toggle = document.querySelector('#language-toggle');
   const about = document.querySelector('#about-copy');
   const chineseAbout = document.querySelector('#about-zh');
+  const teaching = document.querySelector('#teaching-copy');
+  const chineseTeaching = document.querySelector('#teaching-zh');
+  const englishTeaching = document.createDocumentFragment();
+  englishTeaching.append(...[...teaching.childNodes].map(node => node.cloneNode(true)));
   const englishAbout = document.createDocumentFragment();
   englishAbout.append(...[...about.childNodes].map(node => node.cloneNode(true)));
 
@@ -81,6 +85,7 @@
     });
     attributes.forEach(({ element, attribute, zh, en }) => element.setAttribute(attribute, chinese ? zh : en));
     about.replaceChildren((chinese ? chineseAbout.content : englishAbout).cloneNode(true));
+    teaching.replaceChildren((chinese ? chineseTeaching.content : englishTeaching).cloneNode(true));
     news.forEach(({ paragraph, english, time, dateText, dateTitle }) => {
       paragraph.replaceChildren(...(chinese ? [chineseNews(english)] : [...english.childNodes].map(node => node.cloneNode(true))));
       const date = time.getAttribute('datetime');

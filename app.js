@@ -59,7 +59,7 @@
     const observer = new IntersectionObserver(entries => {
       const target = entries.find(entry => entry.isIntersecting);
       if (!target) return;
-      const activeSection = target.target.id === 'research-map' ? 'about' : target.target.id;
+      const activeSection = ({ 'research-map': 'about', teaching: 'publications' })[target.target.id] || target.target.id;
       navLinks.forEach(link => {
         const active = link.getAttribute('href') === `#${activeSection}`;
         link.classList.toggle('active', active);
