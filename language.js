@@ -64,7 +64,9 @@
   function chineseNews(original) {
     const fragment = document.createDocumentFragment();
     const links = [...original.querySelectorAll('a')];
-    if (links.some(link => link.hostname === 'www.swebench.com')) {
+    if (original.dataset.newsType === 'downloads') {
+      fragment.append(englishClone(links[0]), ' 首月下载量已达到 ', strong('13,123'), '！');
+    } else if (links.some(link => link.hostname === 'www.swebench.com')) {
       fragment.append(englishClone(links[0]), ' 在 ', englishClone(links[1]), ' 的',
         strong('开源模型与开源 scaffold'), ' 类别中取得', strong('第二名'), '！');
     } else {

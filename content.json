@@ -377,6 +377,19 @@
   "news": [
     {
       "year": 2026,
+      "paper": "CrossSWE",
+      "source": "https://huggingface.co/datasets/CrossSWE/CrossSWE-Bench",
+      "event_type": "download_milestone",
+      "event_date": "2026-11-30",
+      "event_month": "2026-11",
+      "downloads": 13123,
+      "period": "first month",
+      "text": "CrossSWE reached 13,123 downloads in its first month!",
+      "text_zh": "CrossSWE 首月下载量已达到 13,123！",
+      "evidence_basis": "Download count and first-month period supplied by the user on 2026-11-30."
+    },
+    {
+      "year": 2026,
       "paper": "RSIHub: A Composable Framework for Agent-Evolution Methods",
       "venue": "Meta-Agents Workshop at NeurIPS 2026",
       "source": "https://arxiv.org/abs/2610.32253",
