@@ -23,7 +23,7 @@
     ['.profile-location', '中国，上海'],
     ['.profile-note .eyebrow', '研究方向'],
     ['.profile-focus', '编程智能体、训练数据合成、自我改进、RSI 与仓库级代码生成。'],
-    ['.footer span:last-child', '最近更新：2026 年 11 月'],
+    ['.footer span:last-child', '最近更新：2026 年 12 月'],
     ['#theme-label', '配色 · '],
     ['.appearance-heading > span', '试试不同的配色', 'Choose a theme'],
     ['.appearance-heading > small', '同一布局，即时切换', 'Preview instantly'],
@@ -35,7 +35,7 @@
   const attributes = [
     ['.nav-wrap', 'aria-label', '主导航'],
     ['.profile', 'aria-label', '个人资料'],
-    ['.portrait', 'alt', 'Silin Chen 的头像']
+    ['.portrait', 'alt', '陈思霖（Silin Chen）的头像']
   ].map(([selector, attribute, zh]) => {
     const element = document.querySelector(selector);
     return { element, attribute, zh, en: element.getAttribute(attribute) };
@@ -96,8 +96,8 @@
       else if (dateTitle) time.title = dateTitle;
       else time.removeAttribute('title');
     });
-    document.title = chinese ? 'Silin Chen — 软件工程与人工智能' : englishTitle;
-    description.content = chinese ? 'Silin Chen，即将入读香港科技大学（广州）博士项目，研究面向软件工程的大语言模型、编程智能体、自我改进、评测基准与仓库级代码生成。' : englishDescription;
+    document.title = chinese ? 'Silin Chen（陈思霖） — 软件工程与人工智能' : englishTitle;
+    description.content = chinese ? '陈思霖（Silin Chen），即将入读香港科技大学（广州）博士项目，研究面向软件工程的大语言模型、编程智能体、自我改进、评测基准与仓库级代码生成。' : englishDescription;
     document.querySelector('.appearance-panel').lang = root.lang;
     toggle.textContent = chinese ? 'English' : '中文';
     toggle.lang = chinese ? 'en' : 'zh-CN';

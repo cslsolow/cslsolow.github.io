@@ -91,6 +91,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visib
 .portrait { display: block; width: 164px; height: 164px; object-fit: cover; border-radius: 50%; box-shadow: var(--shadow); border: 1px solid var(--line); }
 h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; line-height: 1.25; letter-spacing: -.55px; }
 h1 { font-size: 36px; margin: 20px 0 9px; }
+.profile-name-zh { display: block; font-size: .65em; margin-top: 6px; letter-spacing: 0; }
 .profile-role { font-size: 15px; margin: 0 0 2px; }
 .profile-subtitle { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.7; }
 .profile-meta { border-top: 1px solid var(--line); margin: 20px 0 16px; padding-top: 17px; color: var(--muted); font-size: 13px; }
