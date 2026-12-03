@@ -126,3 +126,5 @@ research-network.js 提供主题筛选、邻居高亮、键盘聚焦高亮和 Fi
 CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，News 链接到官方 Hugging Face 数据集；中英文均使用首月口径。
 
 2026-12-01：中文姓名为陈思霖；中英文界面的个人资料姓名均显示 Silin Chen（陈思霖），页面标题、描述、头像替代文字和页脚同步包含中文姓名。
+
+2026-12-03：个人资料的社交链接新增 Hugging Face：https://huggingface.co/Silin-Chen，中英文界面均可访问。
