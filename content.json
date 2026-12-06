@@ -472,16 +472,17 @@
     {
       "year": 2025,
       "paper": "SWE-Exp",
-      "source": "https://github.com/cslsolow/SWE-Exp",
+      "source": "https://arxiv.org/abs/2507.23361",
       "event_type": "leaderboard_ranking",
-      "event_date": "2025-08-06",
-      "event_month": "2025-08",
-      "rank": 2,
-      "category": "Methods using both open-source models and open-source scaffolds",
-      "text": "SWE-Exp ranked 2nd on the SWE-bench Verified leaderboard among methods using both open-source models and open-source scaffolds!",
-      "evidence_basis": "User-provided ranking statement and leaderboard screenshot, supplied on 2026-10-20.",
-      "leaderboard": "SWE-bench Verified",
-      "leaderboard_url": "https://www.swebench.com/"
+      "event_date": "2025-07",
+      "event_month": "2025-07",
+      "rank": 1,
+      "category": "Open-source models",
+      "text": "SWE-Exp reached #1 among open-source models on the SWE-bench leaderboard.",
+      "evidence_basis": "Ranking, category, month, and paper link corrected by the user on 2026-12-06.",
+      "leaderboard": "SWE-bench",
+      "leaderboard_url": "https://www.swebench.com/",
+      "text_zh": "SWE-Exp 在 SWE-bench 榜单的开源模型中排名第 1。"
     }
   ],
   "profile": {
@@ -527,5 +528,5 @@
     "name_zh": "陈思霖",
     "display_name": "Silin Chen（陈思霖）"
   },
-  "last_updated_on": "2026-12-03"
+  "last_updated_on": "2026-12-06"
 }

@@ -67,8 +67,8 @@
     if (original.dataset.newsType === 'downloads') {
       fragment.append(englishClone(links[0]), ' 首月下载量已达到 ', strong('13,123'), '！');
     } else if (links.some(link => link.hostname === 'www.swebench.com')) {
-      fragment.append(englishClone(links[0]), ' 在 ', englishClone(links[1]), ' 的',
-        strong('开源模型与开源 scaffold'), ' 类别中取得', strong('第二名'), '！');
+      fragment.append(englishClone(links[0]), ' 在 ', englishClone(links[1]), ' 榜单的',
+        strong('开源模型'), ' 中排名', strong('第 1'), '。');
     } else {
       const onlinePublication = original.textContent.includes('published online');
       fragment.append('我们的论文 ', englishClone(links[0]), onlinePublication ? ' 已在 ' : ' 已被 ',
