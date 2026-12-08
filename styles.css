@@ -107,7 +107,7 @@ main { min-width: 0; }
 section { scroll-margin-top: 86px; }
 section + section { margin-top: 52px; }
 h2 { font-size: 28px; margin: 0 0 22px; }
-#teaching-title { font-size: 20px; margin-bottom: 14px; }
+#teaching-title, #interests-title { font-size: 20px; margin-bottom: 14px; }
 p { margin: 0 0 16px; }
 .about p { line-height: 1.85; }
 strong { font-weight: 650; }
