@@ -65,16 +65,13 @@
     const fragment = document.createDocumentFragment();
     const links = [...original.querySelectorAll('a')];
     if (original.dataset.newsType === 'swe-scale-sft') {
-      fragment.append('我们开源了 ', englishClone(links[0]), '、', englishClone(links[1]), '和', englishClone(links[2]),
-        '！从 ', strong('SWE-at-Scale 合成的 instances'), ' 中随机采样 ', strong('3k'),
-        '，收集修复轨迹用于 ', strong('Qwen3.5-9B'), ' 的 SFT，在 ',
-        strong('SWE-bench Verified'), ' 和 ', strong('SWE-bench Pro v2'), ' 上的 Pass@1 分别达到 ',
-        strong('57.0%'), ' 和 ', strong('55.45%'), '。');
-      const translatedLinks = fragment.querySelectorAll('a');
-      ['合成任务', '修复轨迹'].forEach((label, index) => {
-        translatedLinks[index + 1].textContent = label;
-        translatedLinks[index + 1].removeAttribute('lang');
-      });
+      fragment.append('我们发布了使用 ', strong('SWE-at-Scale'), ' 合成的 ', englishClone(links[0]),
+        '！从该数据集中随机采样 ', strong('3k'), ' 个 instances，收集', englishClone(links[1]),
+        '用于 ', englishClone(links[2]), ' 的 SFT，在 ', strong('SWE-bench Verified'), ' 和 ',
+        strong('SWE-bench Pro v2'), ' 上的 Pass@1 分别达到 ', strong('57.0%'), ' 和 ', strong('55.45%'), '。');
+      const trajectoryLink = fragment.querySelectorAll('a')[1];
+      trajectoryLink.textContent = '修复轨迹';
+      trajectoryLink.removeAttribute('lang');
     } else if (original.dataset.newsType === 'downloads') {
       fragment.append(englishClone(links[0]), ' 首月下载量已达到 ', strong('13,123'), '！');
     } else if (links.some(link => link.hostname === 'www.swebench.com')) {
