@@ -56,7 +56,7 @@ GitHub Pages 配置步骤，主页地址为 `https://cslsolow.github.io/`：
 
 ## News
 
-News 位于 About 和 Publications 之间，列出 Information Processing & Management 的期刊正式上线消息，以及 ASE、ISSTA、EMNLP 和 Internetware 2026 的四条会议接收消息，加上 SWE-Exp 于 2025 年 7 月在 SWE-bench 榜单的开源模型中排名第 1 的消息（榜单链接：https://www.swebench.com/），另有 RSIHub 于 2026-09-03 被 Meta-Agents Workshop at NeurIPS 2026 接收的消息，另有 CrossSWE 首月下载量达到 13,123 的消息（2026-11-30），共八条。SWE-Exp 的排名及日期、RSIHub 的接收状态及日期均采用用户提供的信息。RSIHub 标题和 Paper 链接使用 https://arxiv.org/abs/2610.32253 ，Code 链接保留 https://github.com/simple-agent-lab/RSIHub 。News 显示年月，按事件日期倒序；接收与正式上线分别表述。消息链接至论文、出版社、会议官网或论文作者主页。已移除独立 Open source 栏；论文已有的 Code 链接保留。
+News 位于 About 和 Publications 之间，列出 Information Processing & Management 的期刊正式上线消息，以及 ASE、ISSTA、EMNLP 和 Internetware 2026 的四条会议接收消息，加上 SWE-Exp 于 2025 年 7 月在 SWE-bench 榜单的开源模型中排名第 1 的消息（榜单链接：https://www.swebench.com/），另有 RSIHub 于 2026-09-03 被 Meta-Agents Workshop at NeurIPS 2026 接收的消息，另有 CrossSWE 首月下载量达到 13,123 的消息（2026-11-30），加上 SWE-at-Scale 的 SFT 模型与数据开源进展（Dec 2026），共九条。SWE-Exp 的排名及日期、RSIHub 的接收状态及日期均采用用户提供的信息。RSIHub 标题和 Paper 链接使用 https://arxiv.org/abs/2610.32253 ，Code 链接保留 https://github.com/simple-agent-lab/RSIHub 。News 显示年月，按事件日期倒序；接收与正式上线分别表述。消息链接至论文、出版社、会议官网或论文作者主页。已移除独立 Open source 栏；论文已有的 Code 链接保留。
 
 Planning over Actions 的论文链接采用 DOI `10.1016/j.ipm.2026.105092`。出版社通知确认最终版本于 2026-08-14 上线，News 与 Publications 使用这一时间；其卷期为 2027 年 1 月，仍在 venue 中注明。7 月的邮件为小修，不作为接收证据。
 
@@ -136,3 +136,5 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 2026-12-08：个人兴趣中的名字在中英文界面统一显示为“雪之下雪乃（Yukino Yukinoshita）”，中文名在前，英文名放在括号内。
 
 2026-12-10：About 的中英文简介补充研究工作相关内容可在 GitHub 和 Hugging Face 找到，分别链接至 cslsolow 和 Silin-Chen 的个人主页。
+
+2026-12-10：新增 SWE-at-Scale SFT 开源进展 News，展示随机 3k 子集、修复轨迹和 Qwen3.5-9B SFT。按用户要求使用核对模型卡后的精确 Pass@1：Verified 43.2%→57.0%（216/500→285/500），Pro v2 47.98%→55.45%（308/642→356/642）；采用 epoch 3 checkpoint-129，相较模型卡报告的 Base 参考评测，保留服务配置未确认一致的说明。月份为本次公告的 2026 年 12 月；附 HF 模型、合成 instances、轨迹数据集三个链接。中英文同步。

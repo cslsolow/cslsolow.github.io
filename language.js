@@ -64,7 +64,19 @@
   function chineseNews(original) {
     const fragment = document.createDocumentFragment();
     const links = [...original.querySelectorAll('a')];
-    if (original.dataset.newsType === 'downloads') {
+    if (original.dataset.newsType === 'swe-scale-sft') {
+      fragment.append('我使用 ', englishClone(links[0]), ' 合成的 SWE instances，随机采样 ', strong('3k 子集'),
+        '并收集修复轨迹，对 ', strong('Qwen3.5-9B'), ' 进行 SFT。相较于模型卡报告的 Base 参考结果，Pass@1 在 ',
+        strong('SWE-bench Verified'), ' 上从 ', strong('43.2% 提升至 57.0%'), '（216/500 → 285/500），在 ',
+        strong('SWE-bench Pro v2'), ' 上从 ', strong('47.98% 提升至 55.45%'), '（308/642 → 356/642）。训练好的',
+        englishClone(links[1]), '、', englishClone(links[2]), '和', englishClone(links[3]),
+        '均已在 Hugging Face 开源。Base 与 SFT 评测尚未确认采用完全一致的服务配置。');
+      const translatedLinks = fragment.querySelectorAll('a');
+      ['模型', '合成 instances', '训练轨迹'].forEach((label, index) => {
+        translatedLinks[index + 1].textContent = label;
+        translatedLinks[index + 1].removeAttribute('lang');
+      });
+    } else if (original.dataset.newsType === 'downloads') {
       fragment.append(englishClone(links[0]), ' 首月下载量已达到 ', strong('13,123'), '！');
     } else if (links.some(link => link.hostname === 'www.swebench.com')) {
       fragment.append(englishClone(links[0]), ' 在 ', englishClone(links[1]), ' 榜单的',

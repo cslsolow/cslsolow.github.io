@@ -377,6 +377,40 @@
   "news": [
     {
       "year": 2026,
+      "paper": "SWE-at-Scale",
+      "event_type": "model_and_data_release",
+      "event_date": "2026-12",
+      "event_month": "2026-12",
+      "source": "https://huggingface.co/SWE-at-Scale/SWE-at-Scale-SFT",
+      "model": "Qwen3.5-9B",
+      "training_method": "SFT",
+      "sampled_instances": 3000,
+      "model_url": "https://huggingface.co/SWE-at-Scale/SWE-at-Scale-SFT",
+      "trajectories_url": "https://huggingface.co/datasets/SWE-at-Scale/SWE-at-Scale-Trajectories",
+      "text": "SFT of Qwen3.5-9B on repair trajectories from a random 3k subset of SWE-at-Scale synthesized instances. Compared with the Base reference results reported in the model card, Pass@1 increased from 43.2% to 57.0% on SWE-bench Verified (216/500 to 285/500) and from 47.98% to 55.45% on SWE-bench Pro v2 (308/642 to 356/642). Model, synthesized instances, and training trajectories are openly available on Hugging Face. Identical serving protocols for Base and SFT have not been established.",
+      "evidence_basis": "Training context supplied by the user on 2026-12-10. Exact Pass@1 scores and resolved counts checked against the Hugging Face model card on 2026-12-10 (epoch 3 checkpoint-129). Model card notes that identical serving protocols across Base and SFT have not been established; comparison is observational. Announcement month uses December 2026.",
+      "instances_url": "https://huggingface.co/datasets/SWE-at-Scale/SWE-at-Scale",
+      "results": [
+        {
+          "benchmark": "SWE-bench Verified",
+          "total": 500,
+          "base_resolved": 216,
+          "sft_resolved": 285,
+          "base_pass_at_1": "43.2%",
+          "sft_pass_at_1": "57.0%"
+        },
+        {
+          "benchmark": "SWE-bench Pro v2",
+          "total": 642,
+          "base_resolved": 308,
+          "sft_resolved": 356,
+          "base_pass_at_1": "47.98%",
+          "sft_pass_at_1": "55.45%"
+        }
+      ]
+    },
+    {
+      "year": 2026,
       "paper": "CrossSWE",
       "source": "https://huggingface.co/datasets/CrossSWE/CrossSWE-Bench",
       "event_type": "download_milestone",
