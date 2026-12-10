@@ -66,9 +66,10 @@
     const links = [...original.querySelectorAll('a')];
     if (original.dataset.newsType === 'swe-scale-sft') {
       fragment.append('我们开源了 ', englishClone(links[0]), '、', englishClone(links[1]), '和', englishClone(links[2]),
-        '！使用 ', strong('3k'), ' 个采样任务的修复轨迹进行 SFT，', strong('Qwen3.5-9B'), ' 在 ',
+        '！从 ', strong('SWE-at-Scale 合成的 instances'), ' 中随机采样 ', strong('3k'),
+        '，收集修复轨迹用于 ', strong('Qwen3.5-9B'), ' 的 SFT，在 ',
         strong('SWE-bench Verified'), ' 和 ', strong('SWE-bench Pro v2'), ' 上的 Pass@1 分别达到 ',
-        strong('57.0%'), ' 和 ', strong('55.45%'), '（报告的 Base 分别为 43.2% 和 47.98%）。');
+        strong('57.0%'), ' 和 ', strong('55.45%'), '。');
       const translatedLinks = fragment.querySelectorAll('a');
       ['合成任务', '修复轨迹'].forEach((label, index) => {
         translatedLinks[index + 1].textContent = label;
