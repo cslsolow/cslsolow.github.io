@@ -532,7 +532,13 @@
       "zh": "科研之外，我喜欢雪之下雪乃（Yukino Yukinoshita），也热爱健身。我目前的卧推重量是 75 kg，还在努力变强中！",
       "bench_press_kg": 75,
       "updated_on": "2026-12-08"
+    },
+    "research_resources": {
+      "en": "You can find resources related to my research on GitHub and Hugging Face.",
+      "zh": "我的研究工作相关内容可在 GitHub 和 Hugging Face 找到。",
+      "github": "https://github.com/cslsolow",
+      "hugging_face": "https://huggingface.co/Silin-Chen"
     }
   },
-  "last_updated_on": "2026-12-08"
+  "last_updated_on": "2026-12-10"
 }

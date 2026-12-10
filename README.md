@@ -134,3 +134,5 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 2026-12-08：在 Teaching Experience 下方增加 Personal Interests／个人兴趣，展示雪之下雪乃、健身及目前卧推 75 kg、继续努力的个人介绍；内容依据用户提供，中英文同步。标题与教学经历同为 20px。
 
 2026-12-08：个人兴趣中的名字在中英文界面统一显示为“雪之下雪乃（Yukino Yukinoshita）”，中文名在前，英文名放在括号内。
+
+2026-12-10：About 的中英文简介补充研究工作相关内容可在 GitHub 和 Hugging Face 找到，分别链接至 cslsolow 和 Silin-Chen 的个人主页。
