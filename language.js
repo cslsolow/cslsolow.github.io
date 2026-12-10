@@ -65,14 +65,12 @@
     const fragment = document.createDocumentFragment();
     const links = [...original.querySelectorAll('a')];
     if (original.dataset.newsType === 'swe-scale-sft') {
-      fragment.append('我使用 ', englishClone(links[0]), ' 合成的 SWE instances，随机采样 ', strong('3k 子集'),
-        '并收集修复轨迹，对 ', strong('Qwen3.5-9B'), ' 进行 SFT。相较于模型卡报告的 Base 参考结果，Pass@1 在 ',
-        strong('SWE-bench Verified'), ' 上从 ', strong('43.2% 提升至 57.0%'), '（216/500 → 285/500），在 ',
-        strong('SWE-bench Pro v2'), ' 上从 ', strong('47.98% 提升至 55.45%'), '（308/642 → 356/642）。训练好的',
-        englishClone(links[1]), '、', englishClone(links[2]), '和', englishClone(links[3]),
-        '均已在 Hugging Face 开源。Base 与 SFT 评测尚未确认采用完全一致的服务配置。');
+      fragment.append('我们开源了 ', englishClone(links[0]), '、', englishClone(links[1]), '和', englishClone(links[2]),
+        '！使用 ', strong('3k'), ' 个采样任务的修复轨迹进行 SFT，', strong('Qwen3.5-9B'), ' 在 ',
+        strong('SWE-bench Verified'), ' 和 ', strong('SWE-bench Pro v2'), ' 上的 Pass@1 分别达到 ',
+        strong('57.0%'), ' 和 ', strong('55.45%'), '（报告的 Base 分别为 43.2% 和 47.98%）。');
       const translatedLinks = fragment.querySelectorAll('a');
-      ['模型', '合成 instances', '训练轨迹'].forEach((label, index) => {
+      ['合成任务', '修复轨迹'].forEach((label, index) => {
         translatedLinks[index + 1].textContent = label;
         translatedLinks[index + 1].removeAttribute('lang');
       });

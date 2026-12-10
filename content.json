@@ -387,7 +387,7 @@
       "sampled_instances": 3000,
       "model_url": "https://huggingface.co/SWE-at-Scale/SWE-at-Scale-SFT",
       "trajectories_url": "https://huggingface.co/datasets/SWE-at-Scale/SWE-at-Scale-Trajectories",
-      "text": "SFT of Qwen3.5-9B on repair trajectories from a random 3k subset of SWE-at-Scale synthesized instances. Compared with the Base reference results reported in the model card, Pass@1 increased from 43.2% to 57.0% on SWE-bench Verified (216/500 to 285/500) and from 47.98% to 55.45% on SWE-bench Pro v2 (308/642 to 356/642). Model, synthesized instances, and training trajectories are openly available on Hugging Face. Identical serving protocols for Base and SFT have not been established.",
+      "text": "We released SWE-at-Scale-SFT, synthetic instances, and repair trajectories! Trained on trajectories from 3k sampled instances, our Qwen3.5-9B SFT model reaches 57.0% Pass@1 on SWE-bench Verified and 55.45% on SWE-bench Pro v2 (reported Base: 43.2% and 47.98%, respectively).",
       "evidence_basis": "Training context supplied by the user on 2026-12-10. Exact Pass@1 scores and resolved counts checked against the Hugging Face model card on 2026-12-10 (epoch 3 checkpoint-129). Model card notes that identical serving protocols across Base and SFT have not been established; comparison is observational. Announcement month uses December 2026.",
       "instances_url": "https://huggingface.co/datasets/SWE-at-Scale/SWE-at-Scale",
       "results": [
@@ -407,7 +407,8 @@
           "base_pass_at_1": "47.98%",
           "sft_pass_at_1": "55.45%"
         }
-      ]
+      ],
+      "text_zh": "我们开源了 SWE-at-Scale-SFT、合成任务和修复轨迹！使用 3k 个采样任务的修复轨迹进行 SFT，Qwen3.5-9B 在 SWE-bench Verified 和 SWE-bench Pro v2 上的 Pass@1 分别达到 57.0% 和 55.45%（报告的 Base 分别为 43.2% 和 47.98%）。"
     },
     {
       "year": 2026,
