@@ -131,9 +131,8 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 
 2026-12-06：按用户更正，将 SWE-Exp News 更新为 2025 年 7 月在 SWE-bench 榜单的开源模型中排名第 1；论文链接为 https://arxiv.org/abs/2507.23361，中英文同步。
 
-2026-12-08：在 Teaching Experience 下方增加 Personal Interests／个人兴趣，展示雪之下雪乃、健身及目前卧推 75 kg、继续努力的个人介绍；内容依据用户提供，中英文同步。标题与教学经历同为 20px。
+2026-12-08：在 Teaching Experience 下方增加 Personal Interests／个人兴趣，展示健身及目前卧推 75 kg、继续努力的个人介绍；内容依据用户提供，中英文同步。标题与教学经历同为 20px。
 
-2026-12-08：个人兴趣中的名字在中英文界面统一显示为“雪之下雪乃（Yukino Yukinoshita）”，中文名在前，英文名放在括号内。
 
 2026-12-10：About 的中英文简介补充研究工作相关内容可在 GitHub 和 Hugging Face 找到，分别链接至 cslsolow 和 Silin-Chen 的个人主页。
 
@@ -144,3 +143,5 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 2026-12-10：按用户更正，SFT News 不再展示 Base 分数，明确说明从 SWE-at-Scale 合成的 instances 中随机采样 3k，收集修复轨迹用于 Qwen3.5-9B SFT，保留 57.0%／55.45% 两项 Pass@1 及开源链接。
 
 2026-12-10：SFT News 以发布 SWE-at-Scale 合成的 SWE instances 开头，随后说明从该数据集随机采样 3k、收集修复轨迹进行 SFT 及两项成绩；任务、轨迹和模型各附链接。
+
+2026-12-11：个人兴趣仅保留健身及卧推进展，中英文同步。
