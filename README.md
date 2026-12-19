@@ -56,7 +56,7 @@ GitHub Pages 配置步骤，主页地址为 `https://cslsolow.github.io/`：
 
 ## News
 
-News 位于 About 和 Publications 之间，列出 Information Processing & Management 的期刊正式上线消息，以及 ASE、ISSTA、EMNLP 和 Internetware 2026 的四条会议接收消息，加上 SWE-Exp 于 2025 年 7 月在 SWE-bench 榜单的开源模型中排名第 1 的消息（榜单链接：https://www.swebench.com/），另有 RSIHub 于 2026-09-03 被 Meta-Agents Workshop at NeurIPS 2026 接收的消息，另有 CrossSWE 首月下载量达到 13,123 的消息（2026-11-30），加上 SWE-at-Scale 的 SFT 模型与数据开源进展（Dec 2026），以及 SkillForge、Know Before Fix 被 ICSE 2027（CCF-A）录用的两条消息（Dec 2026），共十一条。SWE-Exp 的排名及日期、RSIHub 的接收状态及日期均采用用户提供的信息。RSIHub 标题和 Paper 链接使用 https://arxiv.org/abs/2610.32253 ，Code 链接保留 https://github.com/simple-agent-lab/RSIHub 。News 显示年月，按事件日期倒序；接收与正式上线分别表述。消息链接至论文、出版社、会议官网或论文作者主页。已移除独立 Open source 栏；论文已有的 Code 链接保留。
+News 位于 About 和 Publications 之间，列出 Information Processing & Management 的期刊正式上线消息，以及 ASE、ISSTA、EMNLP 和 Internetware 2026 的四条会议接收消息，加上 SWE-Exp 于 2025 年 7 月在 SWE-bench 榜单的开源模型中排名第 1 的消息（榜单链接：https://www.swebench.com/），另有 RSIHub 于 2026-09-03 被 Meta-Agents Workshop at NeurIPS 2026 接收的消息，另有 CrossSWE 首月下载量达到 13,123 的消息（2026-11-30），加上 SWE-at-Scale 的 SFT 模型与数据开源进展（Dec 2026），以及 SkillForge、Know Before Fix 被 ICSE 2027（CCF-A）录用的合并消息（Dec 2026），共十条。SWE-Exp 的排名及日期、RSIHub 的接收状态及日期均采用用户提供的信息。RSIHub 标题和 Paper 链接使用 https://arxiv.org/abs/2610.32253 ，Code 链接保留 https://github.com/simple-agent-lab/RSIHub 。News 显示年月，按事件日期倒序；接收与正式上线分别表述。消息链接至论文、出版社、会议官网或论文作者主页。已移除独立 Open source 栏；论文已有的 Code 链接保留。
 
 Planning over Actions 的论文链接采用 DOI `10.1016/j.ipm.2026.105092`。出版社通知确认最终版本于 2026-08-14 上线，News 与 Publications 使用这一时间；其卷期为 2027 年 1 月，仍在 venue 中注明。7 月的邮件为小修，不作为接收证据。
 
@@ -147,3 +147,5 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 2026-12-11：个人兴趣仅保留健身及卧推进展，中英文同步。
 
 2026-12-19：根据用户提供的录用截图，SkillForge 与 Know Before Fix 标注为 ICSE 2027 · CCF-A、reviewed=true；研究关联图显示 ICSE 2027，新增两条中英文接收动态（Dec 2026）。Publications 保留预印本首发日期和既有排序，不将接收月份当作正式出版日期。
+
+2026-12-19：按用户要求将 SkillForge 和 Know Before Fix 的 ICSE 2027 录用动态合并为一条，补充用户提供的中稿率 16.6%（396/2,375），中英文同步。

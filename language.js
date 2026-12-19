@@ -64,7 +64,10 @@
   function chineseNews(original) {
     const fragment = document.createDocumentFragment();
     const links = [...original.querySelectorAll('a')];
-    if (original.dataset.newsType === 'swe-scale-sft') {
+    if (original.dataset.newsType === 'icse-acceptance') {
+      fragment.append('我们的论文 ', englishClone(links[0]), ' 和 ', englishClone(links[1]),
+        ' 已被 ', strong('ICSE 2027（CCF-A）'), ' 接收！中稿率：', strong('16.6%（396/2,375）'), '。');
+    } else if (original.dataset.newsType === 'swe-scale-sft') {
       fragment.append('我们发布了使用 ', strong('SWE-at-Scale'), ' 合成的 ', englishClone(links[0]),
         '！从该数据集中随机采样 ', strong('3k'), ' 个 instances，收集', englishClone(links[1]),
         '用于 ', englishClone(links[2]), ' 的 SFT，在 ', strong('SWE-bench Verified'), ' 和 ',
