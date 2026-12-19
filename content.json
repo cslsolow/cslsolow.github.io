@@ -411,15 +411,15 @@
           "url": "https://arxiv.org/abs/2607.11111"
         }
       ],
-      "venue": "ICSE 2027 (CCF-A)",
+      "venue": "ICSE 2027",
       "event_type": "acceptance",
       "event_date": "2026-12",
       "event_month": "2026-12",
       "acceptance_rate": "16.6%",
       "accepted_papers": 396,
       "submitted_papers": 2375,
-      "text": "Our papers SkillForge and Know Before Fix have been accepted to ICSE 2027 (CCF-A)! Acceptance rate: 16.6% (396/2,375).",
-      "text_zh": "我们的论文 SkillForge 和 Know Before Fix 已被 ICSE 2027（CCF-A）接收！中稿率：16.6%（396/2,375）。",
+      "text": "Our papers SkillForge and Know Before Fix have been accepted to ICSE 2027! Acceptance rate: 16.6% (396/2,375).",
+      "text_zh": "我们的论文 SkillForge 和 Know Before Fix 已被 ICSE 2027接收！中稿率：16.6%（396/2,375）。",
       "evidence_basis": "Acceptance, venue and rate supplied by the user on 2026-12-19; combined into one news item at user request."
     },
     {
