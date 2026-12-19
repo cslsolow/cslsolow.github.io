@@ -149,3 +149,5 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 2026-12-19：根据用户提供的录用截图，SkillForge 与 Know Before Fix 标注为 ICSE 2027 · CCF-A、reviewed=true；研究关联图显示 ICSE 2027，新增两条中英文接收动态（Dec 2026）。Publications 保留预印本首发日期和既有排序，不将接收月份当作正式出版日期。
 
 2026-12-19：按用户要求将 SkillForge 和 Know Before Fix 的 ICSE 2027 录用动态合并为一条，补充用户提供的中稿率 16.6%（396/2,375），中英文同步。
+
+2026-12-19：Publications 为 ASE 2026、ISSTA 2026 补充 CCF-A，连同两篇 ICSE 共四篇 A 类论文。依据 https://ccf.atom.im/ 的 CCF 2026 第七版会议目录；EMNLP 和 IPM 为 B 类，Internetware 为 C 类；NeurIPS Workshop 不标主会等级。图谱保留简短会议名。

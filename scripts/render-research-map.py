@@ -39,7 +39,7 @@ def author_role(paper):
     return ''
 
 
-venues = {'ICSE 2027 · CCF-A': 'ICSE 2027', 'arXiv': 'Preprint', 'ASE 2026': 'ASE 2026', 'ISSTA 2026': 'ISSTA 2026',
+venues = {'ICSE 2027 · CCF-A': 'ICSE 2027', 'arXiv': 'Preprint', 'ASE 2026 · CCF-A': 'ASE 2026', 'ISSTA 2026 · CCF-A': 'ISSTA 2026',
           'Internetware 2026': 'Internetware 2026', 'IP&M · 2027': 'IP&M 2027',
           'EMNLP 2026': 'EMNLP 2026', 'NeurIPS 2026 · Meta-Agents Workshop': 'NeurIPS 2026 Workshop'}
 topic_icons = {
