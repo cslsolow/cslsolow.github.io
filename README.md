@@ -153,3 +153,5 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 2026-12-19：Publications 为 ASE 2026、ISSTA 2026 补充 CCF-A，连同两篇 ICSE 共四篇 A 类论文。依据 https://ccf.atom.im/ 的 CCF 2026 第七版会议目录；EMNLP 和 IPM 为 B 类，Internetware 为 C 类；NeurIPS Workshop 不标主会等级。图谱保留简短会议名。
 
 2026-12-19：News 中去掉 CCF-A 字样，保留论文列表的四篇 CCF-A 标注；合并接收动态和中稿率保持不变。
+
+2026-12-19：中英文接收动态均将 acceptance rate／中稿率放在 ICSE 2027 后的括号内。

@@ -66,7 +66,7 @@
     const links = [...original.querySelectorAll('a')];
     if (original.dataset.newsType === 'icse-acceptance') {
       fragment.append('我们的论文 ', englishClone(links[0]), ' 和 ', englishClone(links[1]),
-        ' 已被 ', strong('ICSE 2027'), ' 接收！中稿率：', strong('16.6%（396/2,375）'), '。');
+        ' 已被 ', strong('ICSE 2027'), '（中稿率：', strong('16.6%，396/2,375'), '）接收！');
     } else if (original.dataset.newsType === 'swe-scale-sft') {
       fragment.append('我们发布了使用 ', strong('SWE-at-Scale'), ' 合成的 ', englishClone(links[0]),
         '！从该数据集中随机采样 ', strong('3k'), ' 个 instances，收集', englishClone(links[1]),
