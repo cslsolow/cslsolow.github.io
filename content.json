@@ -216,7 +216,7 @@
     {
       "id": "2608.18933",
       "year": 2026,
-      "venue": "arXiv",
+      "venue": "ICSE 2027 · CCF-A",
       "first": true,
       "code": "https://github.com/cslsolow/SkillForge",
       "title": "SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution",
@@ -243,7 +243,12 @@
         "Han Li"
       ],
       "authorship_source": "https://arxiv.org/pdf/2608.18933",
-      "authorship_basis": "PDF first-page footnote explicitly names both equal contributors; verified on 2026-11-17."
+      "authorship_basis": "PDF first-page footnote explicitly names both equal contributors; verified on 2026-11-17.",
+      "reviewed": true,
+      "acceptance_month": "2026-12",
+      "acceptance_status": "accepted",
+      "acceptance_basis": "User-confirmed ICSE 2027 acceptance with screenshot on 2026-12-19.",
+      "ccf_rank": "A"
     },
     {
       "year": 2026,
@@ -273,7 +278,7 @@
     {
       "id": "2607.11111",
       "year": 2026,
-      "venue": "arXiv",
+      "venue": "ICSE 2027 · CCF-A",
       "title": "Know Before Fix: QA-Driven Repository Knowledge Acquisition for Software Issue Resolution",
       "authors": "Haotian Lin, Silin Chen, Xiaodong Gu, Yuling Shi, Chengxi Pan, Jiaqi Ge, Mengfan Li, Jianghong Huang, Mengchieh Chuang, Beijun Shen, Haibing Guan",
       "paper": "https://arxiv.org/abs/2607.11111",
@@ -291,7 +296,12 @@
       ],
       "corresponding_author_source": "https://arxiv.org/pdf/2607.11111",
       "corresponding_author_basis": "PDF footnote explicitly names Xiaodong Gu as corresponding author.",
-      "corresponding_author_verified_on": "2026-11-17"
+      "corresponding_author_verified_on": "2026-11-17",
+      "reviewed": true,
+      "acceptance_month": "2026-12",
+      "acceptance_status": "accepted",
+      "acceptance_basis": "User-confirmed ICSE 2027 acceptance with screenshot on 2026-12-19.",
+      "ccf_rank": "A"
     },
     {
       "year": 2026,
@@ -375,6 +385,26 @@
     }
   ],
   "news": [
+    {
+      "year": 2026,
+      "paper": "SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution",
+      "venue": "ICSE 2027 (CCF-A)",
+      "source": "https://arxiv.org/abs/2608.18933",
+      "event_type": "acceptance",
+      "event_date": "2026-12",
+      "event_month": "2026-12",
+      "evidence_basis": "User-provided acceptance screenshot and ICSE 2027 venue statement on 2026-12-19; only announcement month is asserted."
+    },
+    {
+      "year": 2026,
+      "paper": "Know Before Fix: QA-Driven Repository Knowledge Acquisition for Software Issue Resolution",
+      "venue": "ICSE 2027 (CCF-A)",
+      "source": "https://arxiv.org/abs/2607.11111",
+      "event_type": "acceptance",
+      "event_date": "2026-12",
+      "event_month": "2026-12",
+      "evidence_basis": "User-provided acceptance screenshot and ICSE 2027 venue statement on 2026-12-19; only announcement month is asserted."
+    },
     {
       "year": 2026,
       "paper": "SWE-at-Scale",
@@ -575,5 +605,5 @@
       "hugging_face": "https://huggingface.co/Silin-Chen"
     }
   },
-  "last_updated_on": "2026-12-11"
+  "last_updated_on": "2026-12-19"
 }
