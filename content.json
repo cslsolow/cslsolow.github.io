@@ -126,7 +126,14 @@
       "corresponding_author_verified_on": "2026-11-17",
       "ccf_rank": "A",
       "ccf_rank_source": "https://ccf.atom.im/",
-      "ccf_rank_basis": "CCF 2026 seventh-edition directory mirror: conference entries for ASE and ISSTA are category A. Checked 2026-12-19."
+      "ccf_rank_basis": "CCF 2026 seventh-edition directory mirror: conference entries for ASE and ISSTA are category A. Checked 2026-12-19.",
+      "acceptance_decision": "Direct Accept",
+      "acceptance_rate": "20.17%",
+      "accepted_papers": 263,
+      "submitted_papers": 1304,
+      "direct_acceptance_rate": "8.82%",
+      "direct_accepted_papers": 115,
+      "acceptance_statistics_basis": "Direct Accept decision and conference rates supplied by the user."
     },
     {
       "year": 2026,
@@ -536,7 +543,16 @@
       "acceptance_month_source": "https://arxiv.org/abs/2606.14061v3",
       "event_type": "acceptance",
       "event_date": "2026-06-18",
-      "event_month": "2026-06"
+      "event_month": "2026-06",
+      "acceptance_decision": "Direct Accept",
+      "acceptance_rate": "20.17%",
+      "accepted_papers": 263,
+      "submitted_papers": 1304,
+      "direct_acceptance_rate": "8.82%",
+      "direct_accepted_papers": 115,
+      "acceptance_statistics_basis": "Direct Accept decision and conference rates supplied by the user.",
+      "text": "Our paper SeeRepo: LLM Agents Can See Code Repositories received a Direct Accept at ASE 2026 (acceptance rate: 20.17%, 263/1,304; direct acceptance rate: 8.82%, 115/1,304)!",
+      "text_zh": "我们的论文 SeeRepo: LLM Agents Can See Code Repositories 获得 ASE 2026 的 Direct Accept（直接录用）！总录用率：20.17%（263/1,304）；直接录用率：8.82%（115/1,304）。"
     },
     {
       "year": 2026,

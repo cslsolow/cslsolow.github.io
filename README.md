@@ -155,3 +155,5 @@ CrossSWE 首月下载量 13,123 依据用户于 2026-11-30 提供的统计，New
 2026-12-19：News 中去掉 CCF-A 字样，保留论文列表的四篇 CCF-A 标注；合并接收动态和中稿率保持不变。
 
 2026-12-19：中英文接收动态均将 acceptance rate／中稿率放在 ICSE 2027 后的括号内。
+
+SeeRepo 的 ASE 2026 动态注明 Direct Accept，总录用率 20.17%（263/1,304）、直接录用率 8.82%（115/1,304），均由用户提供。Publications 增加 Direct Accept 标签，中英文 News 同步。

@@ -64,7 +64,11 @@
   function chineseNews(original) {
     const fragment = document.createDocumentFragment();
     const links = [...original.querySelectorAll('a')];
-    if (original.dataset.newsType === 'icse-acceptance') {
+    if (original.dataset.newsType === 'ase-direct-accept') {
+      fragment.append('我们的论文 ', englishClone(links[0]), ' 获得 ', strong('ASE 2026'), ' 的 ',
+        strong('Direct Accept'), '（直接录用）！总录用率：', strong('20.17%（263/1,304）'),
+        '；直接录用率：', strong('8.82%（115/1,304）'), '。');
+    } else if (original.dataset.newsType === 'icse-acceptance') {
       fragment.append('我们的论文 ', englishClone(links[0]), ' 和 ', englishClone(links[1]),
         ' 已被 ', strong('ICSE 2027'), '（中稿率：', strong('16.6%，396/2,375'), '）接收！');
     } else if (original.dataset.newsType === 'swe-scale-sft') {
