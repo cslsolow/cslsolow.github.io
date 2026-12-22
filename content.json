@@ -408,6 +408,19 @@
   "news": [
     {
       "year": 2026,
+      "paper": "CrossSWE",
+      "source": "https://huggingface.co/datasets/CrossSWE/CrossSWE-Bench",
+      "event_type": "download_milestone",
+      "event_date": "2026-12-22",
+      "event_month": "2026-12",
+      "downloads": 21908,
+      "period": "last month",
+      "text": "CrossSWE-Bench reached 21,908 monthly downloads on Hugging Face!",
+      "text_zh": "CrossSWE-Bench 在 Hugging Face 上近一个月的下载量达到 21,908 次！",
+      "evidence_basis": "Hugging Face dataset screenshot supplied by the user, showing 21,908 downloads last month."
+    },
+    {
+      "year": 2026,
       "papers": [
         {
           "title": "SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution",
@@ -463,19 +476,6 @@
         }
       ],
       "text_zh": "我们发布了使用 SWE-at-Scale 合成的 SWE instances！从该数据集中随机采样 3k 个 instances，收集修复轨迹用于 Qwen3.5-9B 的 SFT，在 SWE-bench Verified 和 SWE-bench Pro v2 上的 Pass@1 分别达到 57.0% 和 55.45%。"
-    },
-    {
-      "year": 2026,
-      "paper": "CrossSWE",
-      "source": "https://huggingface.co/datasets/CrossSWE/CrossSWE-Bench",
-      "event_type": "download_milestone",
-      "event_date": "2026-11-30",
-      "event_month": "2026-11",
-      "downloads": 13123,
-      "period": "first month",
-      "text": "CrossSWE reached 13,123 downloads in its first month!",
-      "text_zh": "CrossSWE 首月下载量已达到 13,123！",
-      "evidence_basis": "Download count and first-month period supplied by the user on 2026-11-30."
     },
     {
       "year": 2026,
@@ -638,5 +638,5 @@
       "hugging_face": "https://huggingface.co/Silin-Chen"
     }
   },
-  "last_updated_on": "2026-12-19"
+  "last_updated_on": "2026-12-22"
 }

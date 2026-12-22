@@ -80,7 +80,7 @@
       trajectoryLink.textContent = '修复轨迹';
       trajectoryLink.removeAttribute('lang');
     } else if (original.dataset.newsType === 'downloads') {
-      fragment.append(englishClone(links[0]), ' 首月下载量已达到 ', strong('13,123'), '！');
+      fragment.append(englishClone(links[0]), ' 在 Hugging Face 上近一个月的下载量达到 ', strong('21,908'), ' 次！');
     } else if (links.some(link => link.hostname === 'www.swebench.com')) {
       fragment.append(englishClone(links[0]), ' 在 ', englishClone(links[1]), ' 榜单的',
         strong('开源模型'), ' 中排名', strong('第 1'), '。');
